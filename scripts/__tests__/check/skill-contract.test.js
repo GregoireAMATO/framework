@@ -267,6 +267,15 @@ describe("skill check", () => {
     expectError("sibling");
   });
 
+  it("sibling: aidd-handsoff, like the orchestrator, may name a sibling plugin's skill", () => {
+    const guided = path.join(base, "plugins/aidd-handsoff/skills/demo");
+    fs.cpSync(root, guided, { recursive: true });
+    fs.writeFileSync(path.join(guided, "references/rubric.md"), "# Rubric\n\n| Case | Answer |\n| --- | --- |\n| any | /aidd-dev:01-plan |\n");
+    assert.deepEqual(run(guided), { code: 0, out: "", err: "" });
+    mutate("references/rubric.md", "| any | yes |", "| any | /aidd-dev:01-plan |");
+    expectError("sibling");
+  });
+
   it("sibling: a user's skill outside plugins/ may name any plugin's skill", () => {
     const user = path.join(base, ".claude/skills/demo");
     fs.cpSync(root, user, { recursive: true });
