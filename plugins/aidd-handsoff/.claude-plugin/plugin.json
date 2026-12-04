@@ -8,7 +8,8 @@
     "url": "https://github.com/ai-driven-dev"
   },
   "skills": [
-    "./skills/00-start"
+    "./skills/00-start",
+    "./skills/01-think"
   ],
   "keywords": [
     "non-developer",

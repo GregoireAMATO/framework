@@ -1,0 +1,11 @@
+{
+  "kind": "overview",
+  "unit": "file",
+  "scope": ["aidd_docs/tasks/**/overview.md"],
+  "rules": {
+    "OVERVIEW-01": { "op": "template", "in": "overview.md", "template": "../assets/overview-template.md", "optional": ["What may change elsewhere", "Your decisions"], "values": { "status": ["draft", "approved"] }, "why": "the person reads every overview the same way", "fix": "follow overview-template.md" },
+    "OVERVIEW-02": { "op": "forbidden", "in": "overview.md", "regex": "`", "why": "a person who does not code reads no code", "fix": "describe what it does in plain words, without code" },
+    "OVERVIEW-03": { "op": "forbidden", "in": "overview.md", "regex": "(?:\\.{1,2}/|~/|\\b[\\w-]+/[\\w-]+/|\\b[\\w-]+\\.(?:md|json|ya?ml|js|cjs|mjs|ts|tsx|jsx|py|rb|go|java|php|html|css|scss|sql|sh|env|toml|lock)\\b)", "why": "a person who does not code reads no file name", "fix": "name the part of the application, not its file" },
+    "OVERVIEW-04": { "op": "custom", "in": "overview.md", "check": "approval", "why": "the build starts only from an overview the person approved on a known day", "fix": "set approved to the date of the yes when status is approved, and to none when it is draft" }
+  }
+}

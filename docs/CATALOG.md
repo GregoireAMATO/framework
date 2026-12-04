@@ -227,3 +227,16 @@ Takes a person who does not code from an idea to a tried and saved change, in pl
 | Skill | Role | Actions |
 | ----- | ---- | ------- |
 | `00-start` | Create a new project or explain an existing one, set the permissions, fill the business memory | `check`, `settings`, `new-project`, `existing-project`, `business-memory` |
+| `01-think` | Turn an idea into a plain-language overview the person approves, over an AIDD spec and plan | `explore`, `frame`, `plan`, `translate`, `approve` |
+
+<!--extras-aidd-handsoff:start-->
+
+**Hooks**
+
+| Event | Runs |
+| --- | --- |
+| `SessionStart` | `hooks/artifacts.cjs` |
+| `PostToolUse` | `hooks/artifacts.cjs` |
+| `Stop` | `hooks/artifacts.cjs` |
+
+<!--extras-aidd-handsoff:end-->

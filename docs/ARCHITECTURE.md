@@ -121,7 +121,7 @@ A contract states the shape of the files a skill writes, so a script judges it, 
 
 ## Hooks
 
-The contract for the framework's own hooks, not for a hook a user generates with `aidd-context:08-hook-generate`. `aidd-context`, `aidd-dev`, `aidd-pm` and `aidd-telemetry` follow it; `aidd-ui` adopts it in its own change.
+The contract for the framework's own hooks, not for a hook a user generates with `aidd-context:08-hook-generate`. `aidd-context`, `aidd-dev`, `aidd-pm`, `aidd-telemetry` and `aidd-handsoff` follow it; `aidd-ui` adopts it in its own change.
 
 ### Levels and moments
 
