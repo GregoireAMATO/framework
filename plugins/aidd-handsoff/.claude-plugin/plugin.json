@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "aidd-handsoff",
+  "version": "0.1.0",
+  "description": "Beta. Guided path for non-developers: start a project, think an idea through, build it, and know where you are, in plain words. Use when someone who does not code wants to change an application with AI. Do NOT use for developer workflows.",
+  "author": {
+    "name": "AI-Driven Dev",
+    "url": "https://github.com/ai-driven-dev"
+  },
+  "skills": [],
+  "keywords": [
+    "non-developer",
+    "guided",
+    "plain-language",
+    "no-code"
+  ],
+  "repository": "https://github.com/ai-driven-dev/framework",
+  "homepage": "https://ai-driven.dev",
+  "license": "MIT"
+}

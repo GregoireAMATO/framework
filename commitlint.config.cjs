@@ -15,6 +15,7 @@ module.exports = {
         "aidd-orchestrator",
         "aidd-ui",
         "aidd-qa",
+        "aidd-handsoff",
         "context",
         "dev",
         "vcs",

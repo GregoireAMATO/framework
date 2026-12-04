@@ -32,12 +32,12 @@ flowchart LR
 | Knowledge and execution separated | a knowledge plugin produces artifacts to read; it never writes or runs application source |
 | Concern decides placement | a missing capability goes to the plugin owning the concern; the caller delegates |
 | A skill is a router | `SKILL.md` dispatches to actions; the only place a capability is named |
-| Recipe skills discover providers at runtime | by description; only agent permission lists and orchestration references name a provider |
+| Recipe skills discover providers at runtime | by description; only agent permission lists and the references of the sequencing plugins (`aidd-orchestrator`, `aidd-handsoff`) name a provider |
 | Observation is its own layer | `aidd-telemetry` counts what a session consumed; it never touches application source |
 | A launcher runs an external binary, never embeds it | `kanban` broke that and was unwired |
 
 ## Gotchas
 
-- Off the curated install path: `aidd-ui` (beta), `aidd-telemetry` (beta, opt-in), `aidd-qa` (unproven outside this repository).
+- Off the curated install path: `aidd-ui` (beta), `aidd-telemetry` (beta, opt-in), `aidd-qa` (unproven outside this repository), `aidd-handsoff` (beta, for non-developers).
 - A skill never links outside itself: the tree ships flat and as a marketplace, and no relative path survives both.
 - Bundled hooks run Node: without `node` on `PATH`, no memory refresh and no task question.

@@ -11,6 +11,7 @@ The exhaustive list of AIDD plugins, skills, and actions. Skills are invoked thr
 - [aidd-ui](#-aidd-ui) - UI / UX (🧪 beta, off the curated path)
 - [aidd-telemetry](#-aidd-telemetry) - token measurement for Claude Code and Codex (🧪 beta, off the curated path)
 - [aidd-qa](#-aidd-qa) - acceptance QA (🔭 preview, off the curated path)
+- [aidd-handsoff](#-aidd-handsoff) - guided path for non-developers (🧪 beta, off the curated path)
 
 ---
 
@@ -218,3 +219,10 @@ Locks a scenario scope from acceptance criteria, runs it against a reviewed cand
 | Skill               | Role                                                                 | Actions                                                              |
 | ------------------- | --------------------------------------------------------------------- | --------------------------------------------------------------------- |
 | `01-acceptance-qa`  | Lock scenarios from acceptance criteria, run them, and report a verdict per scenario | `01-load-scope`, `02-prerequisites`, `03-prepare-run`, `04-run-scenarios` |
+
+## 🧭 aidd-handsoff
+
+Takes a person who does not code from an idea to a tried and saved change, in plain words, by sequencing the stable AIDD skills.
+
+| Skill | Role | Actions |
+| ----- | ---- | ------- |

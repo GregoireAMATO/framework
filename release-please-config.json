@@ -122,6 +122,17 @@
         }
       ]
     },
+    "plugins/aidd-handsoff": {
+      "release-as": "0.1.0",
+      "package-name": "aidd-handsoff",
+      "extra-files": [
+        {
+          "type": "json",
+          "path": ".claude-plugin/plugin.json",
+          "jsonpath": "$.version"
+        }
+      ]
+    },
     "cli": {
       "release-as": "5.9.0",
       "release-type": "node",

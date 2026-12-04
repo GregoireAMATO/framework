@@ -43,5 +43,10 @@
     "status": "preview",
     "description": "Acceptance QA with video evidence",
     "emoji": "🎬"
+  },
+  "aidd-handsoff": {
+    "status": "beta",
+    "description": "Guided path for non-developers, in plain words",
+    "emoji": "🧭"
   }
 }

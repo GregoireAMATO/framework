@@ -42,6 +42,7 @@ Every other plugin delegates to it.
 | `aidd-orchestrator` | Running other skills end to end |
 | `aidd-ui` | UI and UX design |
 | `aidd-qa` | Acceptance QA with video evidence |
+| `aidd-handsoff` | A guided path for non-developers: start, think, build, status |
 | `aidd-telemetry` | Token measurement |
 
 ## How a skill runs
@@ -69,7 +70,7 @@ flowchart LR
 
 1. A skill links only inside its own directory.
 2. A bundled script is named in backticks, never linked.
-3. Address another plugin as `/plugin:folder` only in dispatch tables and orchestration references.
+3. Address another plugin as `/plugin:folder` only in dispatch tables and orchestration references; only `aidd-orchestrator` and `aidd-handsoff` sequence other plugins' skills.
 4. Find a provider in another plugin by its description.
 5. Keep a bundled script's tests in `scripts/__tests__/`, never in the plugin.
 6. Write only what the target tool supports.

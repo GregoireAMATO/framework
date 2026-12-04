@@ -87,6 +87,15 @@
       "metadata": {
         "recommended": false
       }
+    },
+    {
+      "name": "aidd-handsoff",
+      "source": "./plugins/aidd-handsoff",
+      "description": "Beta. Guided path for non-developers: start a project, think an idea through, build it, and know where you are, in plain words. Use when someone who does not code wants to change an application with AI. Do NOT use for developer workflows.",
+      "strict": true,
+      "metadata": {
+        "recommended": false
+      }
     }
   ]
 }
