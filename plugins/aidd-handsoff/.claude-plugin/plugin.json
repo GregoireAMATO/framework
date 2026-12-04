@@ -9,7 +9,8 @@
   },
   "skills": [
     "./skills/00-start",
-    "./skills/01-think"
+    "./skills/01-think",
+    "./skills/02-build"
   ],
   "keywords": [
     "non-developer",

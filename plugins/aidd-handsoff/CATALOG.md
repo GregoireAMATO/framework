@@ -12,6 +12,7 @@ Auto-generated index of skills, agents, references and assets shipped by the `ai
 - [`skills`](#skills)
   - [`skills/00-start`](#skills00-start)
   - [`skills/01-think`](#skills01-think)
+  - [`skills/02-build`](#skills02-build)
 
 ---
 
@@ -71,4 +72,24 @@ Auto-generated index of skills, agents, references and assets shipped by the `ai
 | `scripts` | [contract.json](skills/01-think/scripts/contract.json) | - |
 | `scripts` | [validate-overview.cjs](skills/01-think/scripts/validate-overview.cjs) | - |
 | `-` | [SKILL.md](skills/01-think/SKILL.md) | `Turns the idea of someone who does not code into a plain-language overview they approve, over an AIDD spec and plan, when they describe a change.` |
+
+#### `skills/02-build`
+
+| Group | File | Description |
+|-------|------|---|
+| `actions` | [01-prepare.md](skills/02-build/actions/01-prepare.md) | - |
+| `actions` | [02-build.md](skills/02-build/actions/02-build.md) | - |
+| `actions` | [03-check.md](skills/02-build/actions/03-check.md) | - |
+| `actions` | [04-try.md](skills/02-build/actions/04-try.md) | - |
+| `actions` | [05-review.md](skills/02-build/actions/05-review.md) | - |
+| `actions` | [06-save.md](skills/02-build/actions/06-save.md) | - |
+| `actions` | [07-merge.md](skills/02-build/actions/07-merge.md) | - |
+| `assets` | [it-request-template.md](skills/02-build/assets/it-request-template.md) | - |
+| `references` | [entry-check.md](skills/02-build/references/entry-check.md) | - |
+| `references` | [handover.md](skills/02-build/references/handover.md) | - |
+| `references` | [lexicon.md](skills/02-build/references/lexicon.md) | - |
+| `references` | [merge.md](skills/02-build/references/merge.md) | - |
+| `references` | [providers.md](skills/02-build/references/providers.md) | - |
+| `references` | [tone.md](skills/02-build/references/tone.md) | - |
+| `-` | [SKILL.md](skills/02-build/SKILL.md) | `Builds a change someone who does not code approved, then checks, tries, reviews, saves and merges it, when they ask to build it.` |
 
