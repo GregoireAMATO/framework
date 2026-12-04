@@ -52,6 +52,7 @@ Une personne non-développeuse, avec le parcours installé sur son poste, fait p
   - si une installation demande des droits d'administrateur, l'IA rédige le mail à la DSI au lieu de forcer l'installation ;
   - une fois trouvée, la procédure de lancement est enregistrée dans la mémoire du projet ;
   - si l'essai change l'idée, le parcours repart de `01-think` sans perdre le travail fait.
+- Sur un projet local, sans serveur, `02-build` fusionne la copie de travail dans la version principale après le « oui » de la personne, pour que le changement suivant parte d'une version qui contient le précédent.
 - Sur un projet hébergé sur GitHub ou GitLab, la personne va jusqu'à la fusion. L'outil de l'hébergeur (`gh` ou `glab`) doit être installé et connecté : sinon, l'IA guide la personne ou rédige le mail à la DSI. Si une règle du dépôt bloque la fusion (branche protégée, approbation obligatoire), l'IA explique qui doit approuver, prépare le message de demande et s'arrête, la demande de fusion restant ouverte.
 - Chaque commande, au démarrage, résume l'état de l'évolution en cours (laquelle, quelle étape, prochaine action) et reprend là où le travail s'était arrêté. `03-status` donne ce même résumé à la demande.
 - Au démarrage de chaque skill du parcours, l'IA vérifie que Node 22.12 ou plus récent et Git sont présents et que les plugins AIDD installés viennent de la même version de la marketplace que lui. Sinon, il s'arrête et explique quoi faire en mots simples.

@@ -17,7 +17,7 @@ flowchart LR
   try --> review["actions/05-review.md"]
   review -->|"a finding to fix"| build
   review --> save["actions/06-save.md"]
-  save -->|"local project"| done((saved))
+  save -->|"local project"| done((merged locally))
   save --> merge["actions/07-merge.md"]
   merge -->|"a rule blocks"| waiting((waiting for approval))
   merge --> merged((merged))

@@ -1,6 +1,6 @@
 ---
 objective: "An installable, off-curated-path aidd-handsoff plugin lets a non-developer in Claude Desktop's Code tab take an idea to a tried and saved change by chaining the stable AIDD skills, without changing any existing plugin."
-status: in-progress
+status: implemented
 ---
 
 # Plan: aidd-handsoff plugin
