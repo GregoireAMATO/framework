@@ -11,7 +11,7 @@ Unify **engineering teams** around **standardized workflows** and **shared best 
 🧱 **IDE agnostic** · 🏗️ **Legacy systems** · 🌱 **Token-optimized** · 🇫🇷 **Made in France**
 
 <p>
-  <!--counts:start--><kbd>10 plugins</kbd> · <kbd>58 skills</kbd> · <kbd>4 agents</kbd><!--counts:end-->
+  <!--counts:start--><kbd>10 plugins</kbd> · <kbd>59 skills</kbd> · <kbd>4 agents</kbd><!--counts:end-->
 </p>
 
 [![Open Source](https://img.shields.io/badge/Open_Source-Yes-yellow?logo=open-source-initiative&logoColor=white)](https://opensource.org/)
@@ -213,7 +213,7 @@ Acceptance QA with video evidence
 <a href="plugins/aidd-handsoff/README.md">
 <img align="right" alt="beta" src="https://img.shields.io/badge/beta-bf8700?style=flat-square" />
 <h3>🧭 aidd-handsoff</h3>
-0 skills<br />
+1 skill<br />
 Guided path for non-developers, in plain words
 </a>
 </td>

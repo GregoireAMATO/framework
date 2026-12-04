@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "defaultMode": "auto",
+    "deny": [
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(git push * --force*)",
+      "Bash(git push * -f*)",
+      "Bash(git push * +*)",
+      "Bash(git push * main)",
+      "Bash(git push * *:main)",
+      "Bash(git push * HEAD:main*)",
+      "Bash(git push * master)",
+      "Bash(git push * HEAD:master*)",
+      "Read(//**/.env)",
+      "Read(//**/.env.*)",
+      "Read(//**/*.pem)",
+      "Read(//**/*.key)",
+      "Read(//**/id_rsa)",
+      "Read(//**/id_rsa.*)",
+      "Read(//**/id_ed25519)",
+      "Read(//**/id_ed25519.*)",
+      "Read(~/.ssh/**)"
+    ]
+  }
+}

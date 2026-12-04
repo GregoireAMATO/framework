@@ -7,7 +7,9 @@
     "name": "AI-Driven Dev",
     "url": "https://github.com/ai-driven-dev"
   },
-  "skills": [],
+  "skills": [
+    "./skills/00-start"
+  ],
   "keywords": [
     "non-developer",
     "guided",

@@ -226,3 +226,4 @@ Takes a person who does not code from an idea to a tried and saved change, in pl
 
 | Skill | Role | Actions |
 | ----- | ---- | ------- |
+| `00-start` | Create a new project or explain an existing one, set the permissions, fill the business memory | `check`, `settings`, `new-project`, `existing-project`, `business-memory` |
