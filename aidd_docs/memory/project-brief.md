@@ -43,5 +43,6 @@
 | Build a target-native plugin tree | `aidd translate <source> --to <tool> --out <dir>` |
 | Count token consumption locally | `aidd telemetry`, `aidd-telemetry:00-init`, `aidd-telemetry:01-usage` |
 | Project memory | `aidd-context:02-project-memory` |
+| Guided path for non-developers | `aidd-handsoff:00-start`, `01-think`, `02-build`, `03-status` |
 
 The plugins and their skills are listed in `.claude-plugin/marketplace.json`.

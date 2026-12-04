@@ -10,7 +10,8 @@
   "skills": [
     "./skills/00-start",
     "./skills/01-think",
-    "./skills/02-build"
+    "./skills/02-build",
+    "./skills/03-status"
   ],
   "keywords": [
     "non-developer",

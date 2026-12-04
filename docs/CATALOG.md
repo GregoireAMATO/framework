@@ -229,6 +229,7 @@ Takes a person who does not code from an idea to a tried and saved change, in pl
 | `00-start` | Create a new project or explain an existing one, set the permissions, fill the business memory | `check`, `settings`, `new-project`, `existing-project`, `business-memory` |
 | `01-think` | Turn an idea into a plain-language overview the person approves, over an AIDD spec and plan | `explore`, `frame`, `plan`, `translate`, `approve` |
 | `02-build` | Build an approved change, check it, let the person try it, review, save and merge it | `prepare`, `build`, `check`, `try`, `review`, `save`, `merge` |
+| `03-status` | Tell which change is in progress, the step it reached and the next action | `tell` |
 
 <!--extras-aidd-handsoff:start-->
 

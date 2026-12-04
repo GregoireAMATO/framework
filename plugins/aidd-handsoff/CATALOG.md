@@ -13,6 +13,7 @@ Auto-generated index of skills, agents, references and assets shipped by the `ai
   - [`skills/00-start`](#skills00-start)
   - [`skills/01-think`](#skills01-think)
   - [`skills/02-build`](#skills02-build)
+  - [`skills/03-status`](#skills03-status)
 
 ---
 
@@ -92,4 +93,15 @@ Auto-generated index of skills, agents, references and assets shipped by the `ai
 | `references` | [providers.md](skills/02-build/references/providers.md) | - |
 | `references` | [tone.md](skills/02-build/references/tone.md) | - |
 | `-` | [SKILL.md](skills/02-build/SKILL.md) | `Builds a change someone who does not code approved, then checks, tries, reviews, saves and merges it, when they ask to build it.` |
+
+#### `skills/03-status`
+
+| Group | File | Description |
+|-------|------|---|
+| `actions` | [01-tell.md](skills/03-status/actions/01-tell.md) | - |
+| `assets` | [it-request-template.md](skills/03-status/assets/it-request-template.md) | - |
+| `references` | [entry-check.md](skills/03-status/references/entry-check.md) | - |
+| `references` | [lexicon.md](skills/03-status/references/lexicon.md) | - |
+| `references` | [tone.md](skills/03-status/references/tone.md) | - |
+| `-` | [SKILL.md](skills/03-status/SKILL.md) | `Tells someone who does not code which change is in progress, the step it reached and the next action, when they ask where they are.` |
 

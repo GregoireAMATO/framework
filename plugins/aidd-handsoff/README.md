@@ -7,6 +7,34 @@ A guided path for non-developers.
 | | |
 | --- | --- |
 | Status | beta, off the recommended path |
-| Install | `/plugin install aidd-handsoff@aidd-framework` |
-| Start with | `/aidd-handsoff:00-start` |
+| Install | paste the prompt below into Claude Desktop's Code tab |
+| Start with | describe your project, or `/aidd-handsoff:00-start` |
 | Skills, agents, hooks | [Catalog](../../docs/CATALOG.md#-aidd-handsoff) |
+
+## Skills
+
+| Say something like | Skill |
+| --- | --- |
+| "Je veux créer une application de…" or "Explique-moi ce projet" | `00-start` |
+| "J'ai une idée…" | `01-think` |
+| "Vas-y, construis-le" | `02-build` |
+| "Où j'en suis ?" | `03-status` |
+
+## Install prompt
+
+Paste this into a new conversation in Claude Desktop's Code tab. It installs AIDD for the whole computer and writes nothing in a project.
+
+```text
+Installe-moi le parcours AIDD pour non-développeurs, pour tous mes projets.
+1. Vérifie que Node 22.12 ou plus récent et Git sont installés. S'il manque l'un des deux, arrête-toi et rédige-moi un mail à la DSI pour demander son installation.
+2. Lance : npx @ai-driven-dev/cli@latest setup --global --ide claude --plugins aidd-context,aidd-dev,aidd-vcs,aidd-pm,aidd-orchestrator,aidd-refine,aidd-handsoff --yes
+3. Vérifie avec : npx @ai-driven-dev/cli@latest doctor --global
+4. Si la commande claude est introuvable et que les plugins ne sont pas activés, dis-moi de taper dans cette conversation : /plugin marketplace add ai-driven-dev/framework, puis /plugin install pour chacun des sept plugins.
+5. Explique-moi en mots simples ce que tu as installé, puis dis-moi de lancer 00-start, pour créer un projet ou découvrir un projet existant.
+Ne modifie aucun projet pendant cette installation.
+```
+
+## Limits
+
+- Built and checked for Claude Desktop's Code tab only, not Cowork.
+- The permission preset cannot refuse a bare `git push` typed while on the main branch; `02-build` never works there.
