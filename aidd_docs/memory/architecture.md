@@ -40,6 +40,6 @@ flowchart LR
 
 - Off the curated install path: `aidd-ui` (beta), `aidd-telemetry` (beta, opt-in), `aidd-qa` (unproven outside this repository), `aidd-handsoff` (beta, for non-developers).
 - A skill never links outside itself: the tree ships flat and as a marketplace, and no relative path survives both.
-- So each `aidd-handsoff` skill carries its own `tone.md`, `lexicon.md` and `profile.md`; `scripts/__tests__/check/handsoff-shared-references.test.js` keeps the copies one text.
+- So each `aidd-handsoff` skill carries its own copy of the shared references and the IT mail template; `scripts/__tests__/check/handsoff-shared-references.test.js` keeps the copies one text.
 - Per-person state goes in the AIDD user folder, never under `~/.claude`: Claude Code asks on every write there, allow rule or not.
 - Bundled hooks run Node: without `node` on `PATH`, no memory refresh and no task question.

@@ -15,10 +15,12 @@ A guided path for non-developers.
 
 | Say something like | Skill |
 | --- | --- |
-| "Je veux créer une application de…" or "Explique-moi ce projet" | `00-start` |
-| "J'ai une idée…" | `01-think` |
-| "Vas-y, construis-le" | `02-build` |
-| "Où j'en suis ?" | `03-status` |
+| "I want to create an app for…" or "Explain this project to me" | `00-start` |
+| "I have an idea…" | `01-think` |
+| "Go ahead, build it" | `02-build` |
+| "Where am I?" | `03-status` |
+
+Say it in your own language: Claude answers in the language of your last message.
 
 ## Two modes
 
@@ -36,21 +38,22 @@ It needs Node, git and the six stable AIDD plugins, all from one marketplace rel
 
 ## Install prompt
 
-Paste this into a new conversation in Claude Desktop's Code tab. It installs AIDD for the whole computer and writes nothing in a project.
+Paste this into a new conversation in Claude Desktop's Code tab, after changing its last line to your language. It installs AIDD for the whole computer and writes nothing in a project.
 
 ```text
-Installe-moi le parcours AIDD pour non-développeurs, pour tous mes projets.
-1. Vérifie que Node 22.12 ou plus récent et Git sont installés. S'il manque l'un des deux, arrête-toi et rédige-moi un mail à la DSI pour demander son installation.
-2. Lance : npx @ai-driven-dev/cli@latest setup --global --ide claude --plugins aidd-context,aidd-dev,aidd-vcs,aidd-pm,aidd-orchestrator,aidd-refine,aidd-handsoff --yes
-3. Vérifie avec : npx @ai-driven-dev/cli@latest doctor --global
-4. Si la commande claude est introuvable et que les plugins ne sont pas activés, dis-moi de taper dans cette conversation : /plugin marketplace add ai-driven-dev/framework, puis /plugin install pour chacun des sept plugins.
-5. Explique-moi en mots simples ce que tu as installé, puis dis-moi de lancer 00-start, pour créer un projet ou découvrir un projet existant.
-Ne modifie aucun projet pendant cette installation.
+Install the AIDD guided path for non-developers, for all my projects.
+1. Check that Node 22.12 or later and Git are installed. If either is missing, stop and draft an email to my IT department asking them to install it.
+2. Run: npx @ai-driven-dev/cli@latest setup --global --ide claude --plugins aidd-context,aidd-dev,aidd-vcs,aidd-pm,aidd-orchestrator,aidd-refine,aidd-handsoff --yes
+3. Check with: npx @ai-driven-dev/cli@latest doctor --global
+4. If the claude command cannot be found and the plugins are not enabled, tell me to type in this conversation: /plugin marketplace add ai-driven-dev/framework, then /plugin install for each of the seven plugins.
+5. Explain in plain words what you installed, then tell me to run 00-start, to create a project or discover an existing one.
+Do not change any project during this installation.
+Speak to me in English.
 ```
 
 ## Limits
 
 - Built for Claude Desktop's Code tab only, not Cowork.
-- Tried headless with `claude -p` only: the Code tab, the install prompt and hosted merges are untried live; in learn mode, "passe" and changing mode by saying so are untried.
+- Tried headless with `claude -p` only: the Code tab, the install prompt and hosted merges are untried live; in learn mode, "skip" and changing mode by saying so are untried.
 - The permission preset cannot refuse a bare `git push` typed while on the main branch; `02-build` never works there.
 - The preset allows writing the profile in the default AIDD user folder only; with `AIDD_USER_CONFIG_DIR` or `XDG_CONFIG_HOME` set, each update of the profile asks for approval.

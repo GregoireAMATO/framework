@@ -1,12 +1,13 @@
-Objet : demande d'installation sur mon poste
+<!-- Write the mail in the person's language; replace every `{{...}}` and delete this comment. -->
+Subject: installation request for my computer
 
-Bonjour,
+Hello,
 
-J'utilise Claude, dans l'application Claude Desktop, pour faire évoluer des applications avec l'aide de l'IA. Pour cela, mon poste a besoin de :
+I use Claude, in the Claude Desktop app, to improve applications with the help of AI. For that, my computer needs:
 
 {{missing items, one line each, with the version needed}}
 
-Pouvez-vous les installer, ou m'indiquer la marche à suivre ?
+Could you install them, or tell me how to proceed?
 
-Merci,
+Thank you,
 {{name}}

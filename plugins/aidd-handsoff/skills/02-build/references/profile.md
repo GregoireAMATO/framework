@@ -35,8 +35,8 @@ do
 
 ## Changing it
 
-- The person asks to understand ("explique-moi", "je veux comprendre"): set the mode to `learn`, and say so in one line.
-- The person asks to stop explaining ("passe", "arrête d'expliquer"): for "passe", skip the explanation of this step only; for a lasting stop, set the mode to `do`, and say so in one line.
+- The person asks to understand ("explain it to me", "I want to understand"): set the mode to `learn`, and say so in one line.
+- The person asks to stop explaining ("skip", "stop explaining"): for "skip", skip the explanation of this step only; for a lasting stop, set the mode to `do`, and say so in one line.
 - Write only the mode and the concepts seen; never remove a concept already seen.
 
 ## What it never changes

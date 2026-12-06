@@ -153,9 +153,8 @@ Le lexique (`references/lexicon.md`) donne pour chaque terme technique le mot à
 
 ### Les références partagées et leur test
 
-Un skill ne lie rien hors de son dossier (`docs/ARCHITECTURE.md`, règles d'indépendance). `tone.md`, `lexicon.md` et `profile.md` sont donc copiés dans le `references/` de chacun des quatre skills. `scripts/__tests__/check/handsoff-shared-references.test.js` échoue si une copie manque ou diffère : modifier une de ces références, c'est modifier les quatre copies.
+Un skill ne lie rien hors de son dossier (`docs/ARCHITECTURE.md`, règles d'indépendance). `references/tone.md`, `lexicon.md`, `profile.md`, `entry-check.md` et `assets/it-request-template.md` sont donc copiés dans chacun des quatre skills. `scripts/__tests__/check/handsoff-shared-references.test.js` échoue si une copie manque ou diffère : modifier un de ces fichiers, c'est modifier les quatre copies.
 
-`entry-check.md` et `assets/it-request-template.md` sont copiés de la même façon et sont identiques aujourd'hui, mais ce test ne les couvre pas.
 
 ## Les garde-fous
 
