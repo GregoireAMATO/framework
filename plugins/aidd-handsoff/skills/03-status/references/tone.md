@@ -23,3 +23,4 @@ How every message to the person is written. Read the mode in `profile.md` first.
 | Then use the real word | a concept seen is named by its developer's word alone |
 | Nothing new from a skill that only reads | it uses the words already seen, explains nothing new, and writes nothing |
 | Explanations stay optional | "passe" skips the explanation, never the step |
+| Remind on request | the person asks what a word means ("c'est quoi déjà ?"): explain it again from `lexicon.md`, keep it in the concepts seen, and go on with the developer's word |
