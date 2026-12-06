@@ -141,15 +141,15 @@ Le profil est ce que le parcours retient de la personne d'un projet à l'autre. 
 
 - Emplacement : `handsoff/profile.md` dans le dossier utilisateur d'AIDD, soit `$AIDD_USER_CONFIG_DIR`, sinon `$XDG_CONFIG_HOME/aidd`, sinon `~/.config/aidd`. C'est la résolution de la CLI (`cli/src/composition/user-config-dir.ts`). Il n'est jamais écrit dans un projet ni commité.
 - Pourquoi pas le dossier de Claude : Claude Code soumet chaque écriture sous `~/.claude` à une approbation, même avec une règle `allow`. Chaque concept noté aurait donc interrompu la personne.
-- Forme : un titre `# Profile`, une section `## Mode` contenant `do` ou `learn`, une section `## Concepts seen` listant les termes techniques déjà expliqués, un par ligne, tels qu'ils figurent dans la première colonne du lexique. Un fichier absent ou un mode inconnu se lit comme `do`.
+- Forme : un titre `# Profile`, une section `## Mode` contenant `do` ou `learn`, une section `## Concepts seen` listant les concepts déjà expliqués, un par ligne, par leur clé : la première colonne du lexique, jamais montrée à la personne. Un fichier absent ou un mode inconnu se lit comme `do`.
 - Création : `plugins/aidd-handsoff/skills/00-start/actions/03-profile.md` pose une seule question, une fois par poste, et n'écrit qu'après un oui. En mode `learn`, ce oui couvre aussi la note de chaque concept expliqué. Sans oui, la conversation utilise `do` et rien n'est écrit.
 - Mode `do` (défaut) : seuls les mots du lexique, aucune explication.
-- Mode `learn` (`references/tone.md`, section Learn mode) : la première fois qu'un concept du lexique se produit vraiment et n'est pas dans les concepts vus, Claude donne le mot du lexique, le terme technique entre parenthèses, puis l'explication de `references/lexicon.md`, en deux lignes. Un seul concept nouveau par message. Le terme est ensuite ajouté aux concepts vus et employé seul. Les noms de fichier, le code et les commandes restent exclus dans les deux modes.
+- Mode `learn` (`references/tone.md`, section Learn mode) : la première fois qu'un concept du lexique se produit vraiment et n'est pas dans les concepts vus, Claude donne le mot du lexique, le mot du développeur entre parenthèses (colonne « Developer's word », par exemple `git` ou `commit`), puis l'explication de `references/lexicon.md`, en deux lignes. Un seul concept nouveau par message. La clé du concept est ensuite ajoutée aux concepts vus, et le mot du développeur est employé seul. Les noms de fichier, le code et les commandes restent exclus dans les deux modes.
 - Changement : "explique-moi" passe en `learn`, un arrêt durable repasse en `do`, "passe" saute l'explication de l'étape en cours et jamais l'étape. Seuls le mode et les concepts vus sont écrits, et un concept vu n'est jamais retiré.
 - `03-status` ne fait que lire : en mode `learn`, il ajoute une ligne donnant le nombre de concepts vus sur le total et celui que la prochaine action apportera, sans rien expliquer de nouveau ni rien écrire.
 - Ce que le profil ne change jamais : ce qui est construit, le oui avant chaque changement du projet, une règle du préréglage. Sur la manière de construire, la mémoire du projet l'emporte.
 
-Le lexique (`references/lexicon.md`) donne pour chaque terme technique le mot à employer en français et son explication pour le mode `learn` ; pour une autre langue, les colonnes françaises sont traduites en gardant un seul mot par terme.
+Le lexique (`references/lexicon.md`) donne pour chaque terme technique le mot à employer en français, le mot du développeur et son explication pour le mode `learn` ; pour une autre langue, les colonnes françaises sont traduites en gardant un seul mot par terme.
 
 ### Les références partagées et leur test
 
@@ -187,7 +187,7 @@ De `run.md`, lignes "Left" :
 
 - Les vérifications en conditions réelles ont tourné sans interface, avec `claude -p --plugin-dir`, pas dans l'onglet Code de Claude Desktop.
 - Ne sont pas testés : le prompt d'installation, la présence de `claude` sur le `PATH` sous Desktop, la fusion des réglages sur un vrai poste, les fusions GitHub et GitLab et les arrêts sur protection, et un second outil au sens de la règle 6 de `CONTRIBUTING.md`.
-- Le profil et le mode `learn` n'ont eu aucune session réelle : la question du premier lancement, l'explication donnée une fois puis réutilisée, "passe", et les concepts vus d'une session à l'autre.
+- Le profil et le mode `learn` ont tourné en headless seulement (Run 2) : question du premier lancement, profil écrit, deux concepts expliqués un par message puis notés, compte relu par `03-status` dans une nouvelle session. "passe" et le changement de mode en le disant n'ont pas été essayés.
 
 De la spec et du plan :
 

@@ -24,3 +24,31 @@
 | 5.1 | headless 03-status | change, step and next action told; nothing written |
 | 5.2 | install prompt written in the plugin README | not run on a workstation |
 | 5.3 | `pnpm exec lefthook run pre-commit --all-files` | every job passes but `cli-type-honesty`, which fails on the base too; scripts tests 2866 pass, 0 fail |
+
+## Run 2
+
+- Head: `b8702a2`
+- Left: live checks ran headless with `claude -p` and the marketplace installed from this checkout, not in Claude Desktop's Code tab; tasks 1 to 5 were not rerun live and their Run 1 results stand, except 2.4, whose flow now holds the profile step and was rerun up to the business memory; "passe" and switching mode by saying so are untested live; the preset's allow rule was given on the command line, as the settings step was declined; `cli-type-honesty` passes once `origin/next` is fetched, Run 1's failure came from the shallow clone
+
+| Task | Validation | Result |
+| ---- | ---------- | ------ |
+| 1.1 | `claude plugin marketplace add` of this checkout, then `claude plugin install` of the seven plugins | installed, read from the checkout |
+| 1.2 | `node scripts/check/run.cjs` | exit 0 |
+| 1.3 | `node --test scripts/__tests__/check/skill-contract.test.js scripts/__tests__/check/overview-contract.test.js` | 69 pass, 0 fail |
+| 1.4 | `node scripts/check/run.cjs` architecture-plugins check | clean |
+| 2.1 | `validate-skill.cjs` on `00-start` after `03-profile.md` and the renumbering | exit 0, after splitting one step into a sub-item (SKILL-11) |
+| 2.2 | entry check of a headless `00-start` | plugins found, same release; not rerun otherwise |
+| 2.3 | not rerun: deny rules unchanged, one allow rule added | Run 1 result stands |
+| 2.4 | headless 00-start in an empty folder, settings declined, learn mode chosen | app created and running, three commits then a fourth for the business rules, `project-brief.md` filled, settings untouched |
+| 3.1 | overview contract test | 5 pass, within the 69 of 1.3 |
+| 3.2 | `validate-spec.cjs` and `validate-plan.cjs` on this task folder | exit 0 each |
+| 3.3 | not rerun: 01-think unchanged but its tone references | Run 1 result stands |
+| 4.1 | not rerun: 02-build unchanged but its tone references | Run 1 result stands |
+| 4.2 | not rerun | Run 1 result stands |
+| 4.3 | not rerun | Run 1 result stands |
+| 5.1 | headless 03-status, new session, learn mode, profile hashed before and after | change, step, next action and "1 notion sur 13 : git"; profile unchanged; the first run named the concept "put under git", fixed by the developer's word column |
+| 5.2 | install prompt | not run on a workstation |
+| 5.3 | `pnpm exec lefthook run pre-commit --all-files` | every job passes, `cli-type-honesty` included; scripts tests 2869 pass, 0 fail |
+| 6.1 | headless 00-start: the mode question, the yes, the profile written | profile under `~/.config/aidd/handsoff/` with `learn`; under `~/.claude/` every write was refused even with an allow rule, so the location moved; with a `~/.config/aidd/handsoff/**` allow rule, no approval asked |
+| 6.2 | same session: the project put under git, then the business rules saved | "Versionner (git)" explained once, the commit of the same message left for later; next message explains "Point de sauvegarde (commit)"; the profile lists `put under git` then `commit` |
+| 6.3 | `handsoff-shared-references.test.js` before the copies, after them, and with one `profile.md` edited alone | fails on the missing copy; 3 pass; fails on the drifting copy |

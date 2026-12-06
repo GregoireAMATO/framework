@@ -51,6 +51,6 @@ Ne modifie aucun projet pendant cette installation.
 ## Limits
 
 - Built for Claude Desktop's Code tab only, not Cowork.
-- Tried headless with `claude -p` only: the Code tab, the install prompt, hosted merges and learn mode are untried live.
+- Tried headless with `claude -p` only: the Code tab, the install prompt and hosted merges are untried live; in learn mode, "passe" and changing mode by saying so are untried.
 - The permission preset cannot refuse a bare `git push` typed while on the main branch; `02-build` never works there.
 - The preset allows writing the profile in the default AIDD user folder only; with `AIDD_USER_CONFIG_DIR` or `XDG_CONFIG_HOME` set, each update of the profile asks for approval.
