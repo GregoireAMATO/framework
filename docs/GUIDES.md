@@ -19,6 +19,7 @@
 | --- | --- |
 | Join an existing project | `/aidd-context:00-onboard` |
 | Start a new project | `/aidd-context:01-bootstrap` |
+| Start without coding, in Claude Desktop's Code tab | `/aidd-handsoff:00-start` ([guided path](../plugins/aidd-handsoff/README.md)) |
 | See what is installed, or which skill fits | `/aidd-context:11-explore` |
 
 ## 2. Memory

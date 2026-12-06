@@ -1,4 +1,4 @@
-# 05 - Business Memory
+# 06 - Business Memory
 
 Keep the project's business knowledge where any later session finds it.
 

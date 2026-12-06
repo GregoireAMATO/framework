@@ -7,6 +7,7 @@
 | Why AIDD instead of my own skills? | You get a shared framework for project context, product planning, development and delivery, packaged for your AI tools. |
 | Does it cost money? | No, it is free (MIT). Model calls use your own plan or API balance. |
 | Where do I start? | `/aidd-context:00-onboard`, or pick a goal in the [guides](GUIDES.md). |
+| I do not code. Can I use it? | Yes, in beta: the [guided path](../plugins/aidd-handsoff/README.md) asks in plain words and builds for you. |
 | Which plugins should I install? | The stable ones: see the [README](../README.md#plugins). |
 | Which tools work? | [Compatibility](COMPATIBILITY.md). |
 | How do I install, update or remove it? | [Install guide](INSTALL.md). |

@@ -15,6 +15,8 @@
 
 Not every tool supports every method: see the [compatibility table](COMPATIBILITY.md).
 
+You do not code: paste the [install prompt](../plugins/aidd-handsoff/README.md#install-prompt) of `aidd-handsoff` instead.
+
 ## CLI
 
 ### Install

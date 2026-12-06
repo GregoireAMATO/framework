@@ -1,4 +1,4 @@
-# 03 - New Project
+# 04 - New Project
 
 Create a first working version of the person's application on their computer.
 
