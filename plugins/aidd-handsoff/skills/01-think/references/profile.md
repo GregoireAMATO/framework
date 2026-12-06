@@ -31,7 +31,7 @@ do
 | Mode | The person wants | So |
 | --- | --- | --- |
 | do | the result | the lexicon's words only, nothing explained |
-| learn | the result, and to understand how it is made | each concept is explained once, the first time it really happens, then named by its technical term |
+| learn | the result, and to understand how it is made | each concept is explained once, the first time it really happens, then named by its developer's word |
 
 ## Changing it
 
