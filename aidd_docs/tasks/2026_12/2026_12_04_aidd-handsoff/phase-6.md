@@ -23,11 +23,13 @@ status: done
             ├── 00-start/
             │   ├── SKILL.md               ✏️ profile step in the flow
             │   ├── actions/
-            │   │   ├── 02-settings.md     ✏️ goes on to the profile
+            │   │   ├── 02-settings.md     ✏️ goes on to the profile; merges allow rules too
             │   │   ├── 03-profile.md      ✅ ask the mode once per workstation
             │   │   ├── 04-new-project.md  ✏️ renumbered from 03
             │   │   ├── 05-existing-project.md  ✏️ renumbered from 04
             │   │   └── 06-business-memory.md   ✏️ renumbered from 05
+            │   ├── assets/
+            │   │   └── settings-preset.json  ✏️ allows writing the profile
             │   └── references/
             │       ├── lexicon.md         ✏️ explanation column for learn mode
             │       ├── profile.md         ✅ where, shape, modes, what it never changes
@@ -40,9 +42,10 @@ status: done
 
 | Scenario | Action | Observable outcome | Actor |
 | --- | --- | --- | --- |
-| Happy path | first 00-start, the person wants to understand | profile written with `learn`, in the Claude folder | system |
+| Happy path | first 00-start, the person wants to understand | profile written with `learn`, in the AIDD user folder | system |
 | Happy path | learn mode, 02-build creates the working copy | "copie de travail (branche)" and its two-line explanation, once; the term is added to the concepts seen | system |
 | Happy path | learn mode, a later session meets the same concept | the technical term alone, no explanation | system |
+| Edge case | the profile under the Claude folder | every write stops on an approval, even with an allow rule: rejected location | system |
 | Edge case | no profile | messages as before: lexicon words only | system |
 | Edge case | "passe" during an explanation | the step goes on without the explanation | system |
 | Edge case | one copy of tone, lexicon or profile edited alone | the shared-references test fails | script |
@@ -74,6 +77,6 @@ status: done
 
 | Task | Acceptance criteria |
 | --- | --- |
-| 1 | the profile is read from and written to the Claude folder only; without it, mode is `do` |
+| 1 | the profile is read from and written to the AIDD user folder only, with no approval prompt under the preset; without it, mode is `do` |
 | 2 | in learn mode, each concept is explained once, then named by its technical term; 03-status writes nothing |
 | 3 | the shared-references test is red on a missing or drifting copy, green otherwise; every check exits 0 |

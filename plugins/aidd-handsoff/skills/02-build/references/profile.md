@@ -4,7 +4,9 @@ What the guided path remembers about the person, across projects: how they want 
 
 ## Where
 
-`aidd-handsoff/profile.md` under `$CLAUDE_CONFIG_DIR`, else under `~/.claude/`. It belongs to the person, never to a project: nothing of it is written in a project or committed.
+`handsoff/profile.md` in the AIDD user folder: `$AIDD_USER_CONFIG_DIR`, else `$XDG_CONFIG_HOME/aidd`, else `~/.config/aidd`. It belongs to the person, never to a project: nothing of it is written in a project or committed.
+
+Not under the Claude folder: Claude Code guards every write there, so each concept noted would stop on an approval.
 
 ## Shape
 

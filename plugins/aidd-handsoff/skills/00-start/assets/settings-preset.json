@@ -1,6 +1,10 @@
 {
   "permissions": {
     "defaultMode": "auto",
+    "allow": [
+      "Write(~/.config/aidd/handsoff/**)",
+      "Edit(~/.config/aidd/handsoff/**)"
+    ],
     "deny": [
       "Bash(git push --force*)",
       "Bash(git push -f*)",

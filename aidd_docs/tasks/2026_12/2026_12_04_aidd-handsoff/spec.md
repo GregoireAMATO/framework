@@ -33,10 +33,11 @@ Une personne non-développeuse, avec le parcours installé sur son poste, fait p
   - vérifications automatiques (tests, lint, CI)
   - versionner (mettre sous Git)
 - La mémoire métier est le `project-brief.md` de la mémoire AIDD, tenue par `aidd-context` (sections Purpose, Users, Domain language, Business rules). `aidd-handsoff` la remplit et la complète. Il ne crée pas de fichier de mémoire de projet à lui.
-- Le profil de la personne est distinct de la mémoire du projet : un fichier dans son dossier Claude (`aidd-handsoff/profile.md` sous `$CLAUDE_CONFIG_DIR`, sinon `~/.claude/`), commun à tous ses projets, jamais écrit dans un projet. Il contient deux choses :
+- Le profil de la personne est distinct de la mémoire du projet : un fichier dans le dossier utilisateur d'AIDD (`handsoff/profile.md` sous `$AIDD_USER_CONFIG_DIR`, sinon `$XDG_CONFIG_HOME/aidd`, sinon `~/.config/aidd`, comme la CLI), commun à tous ses projets, jamais écrit dans un projet. Il contient deux choses :
   - le mode : `do` (le résultat seulement, comportement par défaut) ou `learn` (le résultat, et comprendre comment il est fait) ;
   - les concepts du lexique déjà expliqués à la personne.
 - En mode `learn`, la première fois qu'un concept du lexique se produit vraiment, l'IA donne le mot du lexique, le terme technique entre parenthèses et une explication de deux lignes tirée du lexique ; un seul concept nouveau par message ; ensuite elle emploie le terme technique seul. Les noms de fichier, le code et les commandes restent exclus dans les deux modes.
+- Le profil n'est pas dans le dossier Claude : Claude Code y soumet chaque écriture à une approbation, même avec une règle d'autorisation. Le préréglage autorise l'écriture du profil à son emplacement par défaut.
 - `00-start` demande le mode une fois par poste, avec le « oui » de la personne pour l'enregistrer. La personne change de mode en le disant (« explique-moi », « arrête d'expliquer ») ; « passe » saute une explication, jamais l'étape.
 - Le profil règle la manière d'expliquer, jamais ce qui est construit, le « oui » avant chaque changement du projet ni les interdits du préréglage. Sur la manière de construire, la mémoire du projet l'emporte.
 - Préréglage de permissions, posé par `00-start` dans les réglages utilisateur :
