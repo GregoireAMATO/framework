@@ -2,7 +2,7 @@
 
 ## Run 1
 
-- Head: `0568032`
+- Head: `07269d5`
 - Left: live checks ran headless with `claude -p --plugin-dir`, not in Claude Desktop's Code tab; the install prompt, `claude` on `PATH` under Desktop, the settings merge on a real workstation, GitHub and GitLab merges and protection stops, and a second tool per CONTRIBUTING rule 6 are untested; `cli-type-honesty` fails without these changes too (shallow clone, no `origin/next`); a bare `git push` from the main branch is not expressible as a deny rule; 02-build was changed after the first live run (memory files follow the branch, local merge) and verified by a second cycle
 
 | Task | Validation | Result |
@@ -27,7 +27,7 @@
 
 ## Run 2
 
-- Head: `b8702a2`
+- Head: `895a4c0`
 - Left: live checks ran headless with `claude -p` and the marketplace installed from this checkout, not in Claude Desktop's Code tab; tasks 1 to 5 were not rerun live and their Run 1 results stand, except 2.4, whose flow now holds the profile step and was rerun up to the business memory; "passe" and switching mode by saying so are untested live; the preset's allow rule was given on the command line, as the settings step was declined; `cli-type-honesty` passes once `origin/next` is fetched, Run 1's failure came from the shallow clone
 
 | Task | Validation | Result |
