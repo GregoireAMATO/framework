@@ -108,7 +108,7 @@ Un manifeste de plugin ne porte pas de permissions (`plan.md`, External sources)
 | `defaultMode` | `auto` | Claude ne demande l'autorisation que pour les actions risquées ; le oui sur le fond reste demandé par les skills |
 | `allow` | `Write` et `Edit` sur `~/.config/aidd/handsoff/**` | le profil s'écrit sans demande d'approbation, à son emplacement par défaut |
 | `deny` | `git push --force*`, `git push -f*`, `git push * --force*`, `git push * -f*`, `git push * +*` | aucun envoi forcé, quelle que soit sa forme (option avant ou après la cible, ou refspec préfixée par `+`) |
-| `deny` | `git push * main`, `git push * *:main`, `git push * HEAD:main*`, `git push * master`, `git push * HEAD:master*` | aucun envoi direct sur la version principale |
+| `deny` | `git push * main`, `git push * *:main`, `git push * HEAD:main*`, `git push * master`, `git push * *:master`, `git push * HEAD:master*` | aucun envoi direct sur la version principale |
 | `deny` | `Read` sur `.env`, `.env.*`, `*.pem`, `*.key`, `id_rsa`, `id_ed25519` et leurs variantes, à toute profondeur, et sur `~/.ssh/**` | aucune lecture de secrets |
 
 Le comportement observé de ces règles (lecture d'un `.env`, envoi forcé et envoi sur `main` refusés, envoi d'une branche de feature autorisé) est dans `run.md`, tâche 2.3.

@@ -15,6 +15,7 @@
       "Bash(git push * *:main)",
       "Bash(git push * HEAD:main*)",
       "Bash(git push * master)",
+      "Bash(git push * *:master)",
       "Bash(git push * HEAD:master*)",
       "Read(//**/.env)",
       "Read(//**/.env.*)",
