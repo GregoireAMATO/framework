@@ -1,14 +1,25 @@
 # Tone
 
-How every message to the person is written.
+How every message to the person is written. Read the mode in `profile.md` first.
 
 | Rule | So |
 | --- | --- |
 | Speak the person's language | the language of their last message |
-| Use the lexicon's words | a technical term never appears; `lexicon.md` gives its word |
-| No file name, path, code or command | describe what it does for them instead |
+| Use the lexicon's words | a technical term never appears, except as learn mode below allows; `lexicon.md` gives its word |
+| No file name, path, code or command | describe what it does for them instead, in either mode |
 | One question at a time | wait for the answer before the next one |
 | Recall the yes | every request for approval says that nothing changes in the project without their yes |
 | Say what becomes visible | describe a step by what the person will see, not by how it is built |
 | Short | three to six lines; a list when there are three things or more |
 | Errors in plain words | what happened, what it means for them, the next step |
+
+## Learn mode
+
+| Rule | So |
+| --- | --- |
+| Explain when it happens | the first time a lexicon concept really happens and is not in the concepts seen, give the lexicon's word, the technical term in brackets, then its explanation from `lexicon.md`, in two lines |
+| One new concept per message | another one waits for the next message where it happens |
+| Remember it | add the term to the concepts seen once explained |
+| Then use the real word | a concept seen is named by its technical term alone |
+| Nothing new from a skill that only reads | it uses the words already seen, explains nothing new, and writes nothing |
+| Explanations stay optional | "passe" skips the explanation, never the step |

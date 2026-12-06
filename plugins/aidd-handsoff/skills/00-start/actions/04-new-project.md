@@ -16,7 +16,7 @@ The person's idea, in their words.
 6. Start the application, and give the person the address to open.
    - It does not start: fix it and start again, or, once you judge you are going in circles, tell the person what blocks and offer to draft a message for a developer.
 7. Note how to start and stop the application in the project memory, under how it is run.
-8. Read [business memory](05-business-memory.md).
+8. Read [business memory](06-business-memory.md).
 
 ## Output
 

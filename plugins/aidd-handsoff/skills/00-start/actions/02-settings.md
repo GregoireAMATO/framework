@@ -15,7 +15,7 @@ The user settings file: `settings.json` under `$CLAUDE_CONFIG_DIR`, else under `
    - No: write nothing, tell them Claude will ask before many actions, and go to step 6.
 4. Merge the preset into the user settings file, keeping every existing key and rule, and adding each deny rule once.
 5. Read the file back and check it parses and holds every preset value, fixing and repeating until it does.
-6. Read [new project](03-new-project.md) when the folder holds no file other than hidden ones, else [existing project](04-existing-project.md).
+6. Read [profile](03-profile.md).
 
 ## Output
 

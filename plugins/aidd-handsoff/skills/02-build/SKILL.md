@@ -27,7 +27,7 @@ Each box is a file: read it, then do what it says.
 
 ## Transversal rules
 
-- Write every message to the person as `references/tone.md` says, with the words of `references/lexicon.md`.
+- Write every message to the person as `references/tone.md` says, with the words of `references/lexicon.md` and the mode of `references/profile.md`.
 - Offer a developer's help as `references/handover.md` says, at any step.
 - Call another plugin's skill only as `references/providers.md` lists it.
 - Never work on the main version directly, and never bypass a rule of the repository.

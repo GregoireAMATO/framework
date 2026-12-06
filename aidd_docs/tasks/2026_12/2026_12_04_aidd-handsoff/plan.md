@@ -16,6 +16,7 @@ Source: aidd_docs/tasks/2026_12/2026_12_04_aidd-handsoff/spec.md
 | 3 | Think skill and the overview kind | [`phase-3.md`](./phase-3.md) | 2 |
 | 4 | Build skill: approved overview to saved change | [`phase-4.md`](./phase-4.md) | 3 |
 | 5 | Status skill, install prompt and release proof | [`phase-5.md`](./phase-5.md) | 4 |
+| 6 | Profile and learn mode | [`phase-6.md`](./phase-6.md) | 2, 5 |
 
 ## External sources
 
@@ -74,3 +75,4 @@ Source: aidd_docs/tasks/2026_12/2026_12_04_aidd-handsoff/spec.md
 | Business memory is the project memory's `project-brief.md`, filled through `aidd-context:02-project-memory` | one memory bank; a developer taking over the POC finds it where AIDD keeps it |
 | Compatibility = installed AIDD plugins come from the same marketplace version as `aidd-handsoff` | the plugin ships in the same release, so one version settles it |
 | First release tagged `aidd-handsoff-v0.1.0`, status beta in `docs/assets/plugins/plugins.json` | unproven with real non-developers |
+| The person's profile (mode `do` or `learn`, concepts seen) lives in their Claude folder, apart from the project memory | it follows the person across projects, and a project never carries one person's preferences |

@@ -18,6 +18,7 @@ The project folder.
    - An implemented plan, merged or on a local project: the change is done.
 4. Read the current branch and `git status`, and note any work not saved.
 5. Tell the person, in three lines, the change by its overview title, the step reached, and the next action with the sentence that starts it.
+6. In learn mode, add one line: how many concepts of the lexicon they have seen, out of how many, and the one the next action will bring, if any.
 
 ## Output
 

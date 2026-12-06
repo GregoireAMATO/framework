@@ -44,13 +44,15 @@ Auto-generated index of skills, agents, references and assets shipped by the `ai
 |-------|------|---|
 | `actions` | [01-check.md](skills/00-start/actions/01-check.md) | - |
 | `actions` | [02-settings.md](skills/00-start/actions/02-settings.md) | - |
-| `actions` | [03-new-project.md](skills/00-start/actions/03-new-project.md) | - |
-| `actions` | [04-existing-project.md](skills/00-start/actions/04-existing-project.md) | - |
-| `actions` | [05-business-memory.md](skills/00-start/actions/05-business-memory.md) | - |
+| `actions` | [03-profile.md](skills/00-start/actions/03-profile.md) | - |
+| `actions` | [04-new-project.md](skills/00-start/actions/04-new-project.md) | - |
+| `actions` | [05-existing-project.md](skills/00-start/actions/05-existing-project.md) | - |
+| `actions` | [06-business-memory.md](skills/00-start/actions/06-business-memory.md) | - |
 | `assets` | [it-request-template.md](skills/00-start/assets/it-request-template.md) | - |
 | `assets` | [settings-preset.json](skills/00-start/assets/settings-preset.json) | - |
 | `references` | [entry-check.md](skills/00-start/references/entry-check.md) | - |
 | `references` | [lexicon.md](skills/00-start/references/lexicon.md) | - |
+| `references` | [profile.md](skills/00-start/references/profile.md) | - |
 | `references` | [providers.md](skills/00-start/references/providers.md) | - |
 | `references` | [tone.md](skills/00-start/references/tone.md) | - |
 | `-` | [SKILL.md](skills/00-start/SKILL.md) | `Opens a project for someone who does not code, creating a new application or explaining an existing one, when they want to start.` |
@@ -68,6 +70,7 @@ Auto-generated index of skills, agents, references and assets shipped by the `ai
 | `assets` | [overview-template.md](skills/01-think/assets/overview-template.md) | - |
 | `references` | [entry-check.md](skills/01-think/references/entry-check.md) | - |
 | `references` | [lexicon.md](skills/01-think/references/lexicon.md) | - |
+| `references` | [profile.md](skills/01-think/references/profile.md) | - |
 | `references` | [providers.md](skills/01-think/references/providers.md) | - |
 | `references` | [tone.md](skills/01-think/references/tone.md) | - |
 | `scripts` | [contract.json](skills/01-think/scripts/contract.json) | - |
@@ -90,6 +93,7 @@ Auto-generated index of skills, agents, references and assets shipped by the `ai
 | `references` | [handover.md](skills/02-build/references/handover.md) | - |
 | `references` | [lexicon.md](skills/02-build/references/lexicon.md) | - |
 | `references` | [merge.md](skills/02-build/references/merge.md) | - |
+| `references` | [profile.md](skills/02-build/references/profile.md) | - |
 | `references` | [providers.md](skills/02-build/references/providers.md) | - |
 | `references` | [tone.md](skills/02-build/references/tone.md) | - |
 | `-` | [SKILL.md](skills/02-build/SKILL.md) | `Builds a change someone who does not code approved, then checks, tries, reviews, saves and merges it, when they ask to build it.` |
@@ -102,6 +106,7 @@ Auto-generated index of skills, agents, references and assets shipped by the `ai
 | `assets` | [it-request-template.md](skills/03-status/assets/it-request-template.md) | - |
 | `references` | [entry-check.md](skills/03-status/references/entry-check.md) | - |
 | `references` | [lexicon.md](skills/03-status/references/lexicon.md) | - |
+| `references` | [profile.md](skills/03-status/references/profile.md) | - |
 | `references` | [tone.md](skills/03-status/references/tone.md) | - |
 | `-` | [SKILL.md](skills/03-status/SKILL.md) | `Tells someone who does not code which change is in progress, the step it reached and the next action, when they ask where they are.` |
 

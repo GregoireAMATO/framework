@@ -13,7 +13,7 @@ The project folder.
 3. Tell them how to start it, and offer to start it now.
    - Yes: start it, give the address, and note the procedure in the project memory when it is missing.
 4. Run `git status` and check that only memory files changed.
-5. Read [business memory](05-business-memory.md).
+5. Read [business memory](06-business-memory.md).
 
 ## Output
 

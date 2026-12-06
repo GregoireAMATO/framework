@@ -14,5 +14,5 @@ Each box is a file: read it, then do what it says.
 
 ## Transversal rules
 
-- Write every message to the person as `references/tone.md` says, with the words of `references/lexicon.md`.
+- Write every message to the person as `references/tone.md` says, with the words of `references/lexicon.md` and the mode of `references/profile.md`.
 - Change nothing: this skill only reads.

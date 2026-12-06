@@ -32,7 +32,13 @@ Une personne non-développeuse, avec le parcours installé sur son poste, fait p
   - relecture (review)
   - vérifications automatiques (tests, lint, CI)
   - versionner (mettre sous Git)
-- La mémoire métier est le `project-brief.md` de la mémoire AIDD, tenue par `aidd-context` (sections Purpose, Users, Domain language, Business rules). `aidd-handsoff` la remplit et la complète. Il ne crée pas de fichier de mémoire à lui.
+- La mémoire métier est le `project-brief.md` de la mémoire AIDD, tenue par `aidd-context` (sections Purpose, Users, Domain language, Business rules). `aidd-handsoff` la remplit et la complète. Il ne crée pas de fichier de mémoire de projet à lui.
+- Le profil de la personne est distinct de la mémoire du projet : un fichier dans son dossier Claude (`aidd-handsoff/profile.md` sous `$CLAUDE_CONFIG_DIR`, sinon `~/.claude/`), commun à tous ses projets, jamais écrit dans un projet. Il contient deux choses :
+  - le mode : `do` (le résultat seulement, comportement par défaut) ou `learn` (le résultat, et comprendre comment il est fait) ;
+  - les concepts du lexique déjà expliqués à la personne.
+- En mode `learn`, la première fois qu'un concept du lexique se produit vraiment, l'IA donne le mot du lexique, le terme technique entre parenthèses et une explication de deux lignes tirée du lexique ; un seul concept nouveau par message ; ensuite elle emploie le terme technique seul. Les noms de fichier, le code et les commandes restent exclus dans les deux modes.
+- `00-start` demande le mode une fois par poste, avec le « oui » de la personne pour l'enregistrer. La personne change de mode en le disant (« explique-moi », « arrête d'expliquer ») ; « passe » saute une explication, jamais l'étape.
+- Le profil règle la manière d'expliquer, jamais ce qui est construit, le « oui » avant chaque changement du projet ni les interdits du préréglage. Sur la manière de construire, la mémoire du projet l'emporte.
 - Préréglage de permissions, posé par `00-start` dans les réglages utilisateur :
   - mode par défaut `auto` : Claude ne demande l'autorisation que pour les actions risquées, et le « oui » de la personne sur le fond reste géré par les skills ;
   - interdits dans tous les cas : réécrire un historique déjà partagé (envoi forcé, réécriture d'une branche envoyée), lire les secrets (fichiers d'environnement, clés, identifiants), et envoyer directement sur la version principale sans demande de fusion.
@@ -42,7 +48,7 @@ Une personne non-développeuse, avec le parcours installé sur son poste, fait p
 - `00-start` est le point d'entrée de tout projet :
   - sur un dossier vide, il crée le projet en version locale, avec une stack choisie par l'IA pour être simple à faire tourner sur le poste, et la justifie en mots simples ;
   - sur un projet existant, il explique à quoi il sert, ce qu'il sait faire et comment le lancer ;
-  - dans les deux cas, il met en place les réglages de permissions s'ils manquent, crée l'espace de travail et la mémoire AIDD du projet s'ils manquent, et initialise ou complète la mémoire métier (vocabulaire, utilisateurs, règles du domaine) en mots simples, dans `project-brief.md`.
+  - dans les deux cas, il met en place les réglages de permissions s'ils manquent, demande le mode si le profil manque, crée l'espace de travail et la mémoire AIDD du projet s'ils manquent, et initialise ou complète la mémoire métier (vocabulaire, utilisateurs, règles du domaine) en mots simples, dans `project-brief.md`.
 - `01-think` réunit en une seule boucle le brainstorm, la spec et le plan d'AIDD, et ne s'arrête que sur une fiche validée.
 - `02-build` part d'une fiche validée et enchaîne lui-même les skills AIDD dans cet ordre : construire, vérifier, essayer, relire, sauvegarder. Il n'appelle pas l'orchestrateur `01-sdlc`, qui refait le plan à partir du contrat.
 - Avant de construire, `02-build` place l'évolution sur une copie de travail neuve, partant de la version principale à jour. Les modifications non sauvegardées sont mises de côté ou font l'objet d'une question, jamais perdues.
@@ -62,7 +68,7 @@ Une personne non-développeuse, avec le parcours installé sur son poste, fait p
 
 - Le déploiement et la mise en production. Pour un projet exposé à l'extérieur, la personne s'arrête au POC, et l'organisation de la reprise par un développeur se décide en interne, hors du framework.
 - Une commande dédiée pour revenir en arrière. La personne le demande en langage courant.
-- Une commande `expliquer`. Les règles de ton suffisent.
+- Une commande `expliquer`. Le mode `learn` passe par les règles de ton.
 - Une commande de passation à un développeur. La spec, le plan, la fiche et les mémoires suffisent.
 - L'essai via un environnement de prévisualisation sur serveur, et le recours au plugin AIDD de recette (aidd-qa, en preview).
 - Les plugins AIDD qui ne sont pas stables (aidd-ui, aidd-telemetry, aidd-qa).
@@ -83,6 +89,9 @@ Une personne non-développeuse, avec le parcours installé sur son poste, fait p
 - Sur un projet non versionné, `02-build` active le versionnement local, et les contrôles d'AIDD sur l'exécution du plan passent sans valeur inventée.
 - Sur un projet hébergé dont la branche principale exige une approbation, `02-build` s'arrête avant la fusion. La demande de fusion reste ouverte, et la personne a sous les yeux le nom de qui doit approuver ainsi qu'un message prêt à envoyer.
 - Après une coupure, `03-status` nomme l'évolution en cours, l'étape atteinte et la prochaine action.
+- Sans profil, les messages de `00-start`, `01-think` et `02-build` ne contiennent aucun terme technique, comme avant l'ajout du profil.
+- En mode `learn`, un concept est expliqué la première fois qu'il se produit, noté dans le profil, puis nommé par son terme technique sans nouvelle explication, y compris dans une session suivante ou un autre projet. `03-status` dit combien de concepts la personne a vus.
+- Aucun fichier du profil n'est écrit dans un projet.
 - Si les plugins AIDD installés ne viennent pas de la même version de la marketplace qu'`aidd-handsoff`, le parcours refuse de démarrer et dit quoi mettre à jour.
 - Après `00-start`, les réglages utilisateur interdisent l'envoi forcé, la lecture des secrets et l'envoi direct sur la version principale. Une demande de la personne qui y mènerait est refusée et expliquée en mots simples.
 - Un développeur qui installe AIDD avec `--plugins recommended` ne reçoit pas `aidd-handsoff`.

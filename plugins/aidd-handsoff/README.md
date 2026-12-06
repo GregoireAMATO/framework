@@ -20,6 +20,10 @@ A guided path for non-developers.
 | "Vas-y, construis-le" | `02-build` |
 | "Où j'en suis ?" | `03-status` |
 
+## Two modes
+
+`00-start` asks once per computer whether the person wants only the result (`do`, the default) or also to understand how it is made (`learn`). In learn mode, each concept of the lexicon is explained once, the first time it happens, then named by its real word; `03-status` tells how many they have seen. The choice and the concepts seen live in the person's Claude folder, never in a project, and the person changes mode by saying so. The mode changes how Claude explains, never what it builds or the yes it asks for.
+
 ## Install prompt
 
 Paste this into a new conversation in Claude Desktop's Code tab. It installs AIDD for the whole computer and writes nothing in a project.
